@@ -6,6 +6,66 @@ Gain more practical experience by using this repository that contains a Python W
 
 [![Powered by Awesome Copilot](https://img.shields.io/badge/Powered_by-Awesome_Copilot-blue?logo=githubcopilot)](https://aka.ms/awesome-github-copilot)
 
+## Getting Started
+
+Follow these steps to run the project locally and run the tests.
+
+### Prerequisites
+
+- Python 3.8 or newer
+- Git
+- (Optional) [GitHub Codespaces]
+
+### Quickstart (local)
+
+1. Clone the repository:
+
+```
+git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+cd mslearn-advanced-copilot
+```
+
+2. Create and activate a virtual environment, then install dependencies:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+3. Run the development server with Uvicorn:
+
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+
+4. Open the interactive API docs in your browser:
+
+```
+http://localhost:8000/docs
+```
+
+### Run tests
+
+Run the full test suite with pytest:
+
+```bash
+pytest -q
+```
+
+You can also run the small example test embedded in `main.py` by executing:
+
+```bash
+python main.py
+```
+
+### Notes
+
+- The API endpoints are defined in `main.py`. The main endpoints are `/countries`, `/countries/{country}` and `/countries/{country}/{city}/{month}`.
+- OpenAPI schema is generated to `.well-known/openapi.json` on startup.
+
+
 ## Requirements
 
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
